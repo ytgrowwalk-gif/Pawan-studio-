@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pawan Studio - Offline Apps & Games</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --bg: #f8fafc;
+            --card: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --border: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Hero / Header Section */
+        header {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            color: #ffffff;
+            padding: 64px 20px;
+            text-align: center;
+        }
+
+        .studio-badge {
+            display: inline-block;
+            background: rgba(37, 99, 235, 0.25);
+            color: #93c5fd;
+            border: 1px solid rgba(147, 197, 253, 0.3);
+            padding: 6px 14px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+            letter-spacing: 0.5px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
+        }
+
+        header p {
+            max-width: 600px;
+            margin: 0 auto;
+            color: #cbd5e1;
+            font-size: 1.05rem;
+        }
+
+        /* Main Content */
+        main {
+            max-width: 850px;
+            width: 100%;
+            margin: -30px auto 40px;
+            padding: 0 16px;
+            flex: 1;
+        }
+
+        .card {
+            background: var(--card);
+            border-radius: 16px;
+            padding: 28px;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 4px 10px -2px rgba(0, 0, 0, 0.03);
+            border: 1px solid var(--border);
+            margin-bottom: 24px;
+        }
+
+        .card h2 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: var(--text-main);
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.98rem;
+            margin-bottom: 16px;
+        }
+
+        /* Features Grid */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .feature-box {
+            background: var(--bg);
+            padding: 16px;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+        }
+
+        .feature-box h3 {
+            font-size: 1rem;
+            margin-bottom: 4px;
+            color: var(--primary);
+        }
+
+        .feature-box p {
+            font-size: 0.88rem;
+            margin: 0;
+        }
+
+        /* Privacy Policy Section */
+        .policy-card {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+            background: linear-gradient(to right, #ffffff, #eff6ff);
+            border-left: 4px solid var(--primary);
+        }
+
+        .policy-info h3 {
+            font-size: 1.15rem;
+            margin-bottom: 4px;
+        }
+
+        .policy-info p {
+            margin: 0;
+            font-size: 0.92rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--primary);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 12px 22px;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+        }
+
+        .btn:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-1px);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 24px 16px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border);
+            background: var(--card);
+        }
+
+        footer a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            .policy-card {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="studio-badge">INDEPENDENT APP DEVELOPER</div>
+        <h1>Pawan Studio</h1>
+        <p>We build fast, lightweight, and 100% offline utility apps and games designed to make your everyday digital life simple and free.</p>
+    </header>
+
+    <main>
+        <!-- About Studio Card -->
+        <div class="card">
+            <h2>About Our Apps & Games</h2>
+            <p>At <strong>Pawan Studio</strong>, we focus on creating high-quality Android applications and casual games that work smoothly without requiring an internet connection. Our goal is to provide clean, free-to-use tools with zero unnecessary clutter.</p>
+            
+            <div class="features">
+                <div class="feature-box">
+                    <h3>⚡ 100% Offline</h3>
+                    <p>Use our apps and play games anywhere without mobile data or Wi-Fi.</p>
+                </div>
+                <div class="feature-box">
+                    <h3>🔒 Privacy First</h3>
+                    <p>Your files and data stay safely on your device—never uploaded to any server.</p>
+                </div>
+                <div class="feature-box">
+                    <h3>🆓 Free & Simple</h3>
+                    <p>Lightweight, easy-to-use free versions built for everyone.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Privacy Policy Section -->
+        <div class="card policy-card">
+            <div class="policy-info">
+                <h3>📄 Privacy Policy</h3>
+                <p>Read how our offline apps protect your data and device privacy.</p>
+            </div>
+            <!-- Link connected to PdfMitra-privacy.html -->
+            <a href="PdfMitra-privacy.html" class="btn">PdfMitra Privacy Policy →</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 <strong>Pawan Studio</strong>. All rights reserved.</p>
+        <p style="margin-top: 4px;">Need help? Contact us at <a href="mailto:taskrewardhuboffical@gmail.com">taskrewardhuboffical@gmail.com</a></p>
+    </footer>
+
+</body>
+</html>
