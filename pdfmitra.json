@@ -1,6 +1,19 @@
 {
-  "version": "1.2",
-  "versionCode": 12,
-  "shareUrl": "https://github.com/ytgrowwalk-gif/pawanstudio-updates/releases/latest",
-  "updateUrl": "https://github.com/ytgrowwalk-gif/pawanstudio-updates/releases/latest"
+  "appId": "in.pawanstudio.pdfmitra",
+  "appName": "PdfMitra: Offline Photo to PDF & Doc Scanner",
+  "latestVersion": "1.3",
+  "version": "1.3",
+  "versionCode": 13,
+  "minAndroidVersion": "9",
+  "maxAndroidVersion": "16",
+  "forceUpdate": false,
+  "updateTitle": "PdfMitra v1.3 Latest Version",
+  "changelog": [
+    "Updated app logo",
+    "Automatic update detection",
+    "Dynamic share link with offline configuration storage"
+  ],
+  "updateUrl": "https://play.google.com/store/apps/details?id=in.pawanstudio.pdfmitra",
+  "shareUrl": "https://play.google.com/store/apps/details?id=in.pawanstudio.pdfmitra",
+  "lottieAnimationUrl": ""
 }
